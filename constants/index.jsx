@@ -1,0 +1,3 @@
+export const supabaseUrl = "https://iaqrappjfaeorbujvhru.supabase.co";
+export const supabaseAnonKey =
+  "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImlhcXJhcHBqZmFlb3JidWp2aHJ1Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3NTI4NjY5MjUsImV4cCI6MjA2ODQ0MjkyNX0.W6n6bT-IumiRVBsD6-6pW5CqVb3_yQTJFKQsHeUzVaU";
